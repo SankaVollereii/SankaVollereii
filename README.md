@@ -44,7 +44,7 @@
 
 <h3 align="center">📱 Let's Connect</h3>
 <div align="center">
-  <a href="https://www.tiktok.com/@sankanime">
+  <a href="https://www.tiktok.com/@sankanimee">
     <img src="https://img.shields.io/badge/TikTok-%23000000.svg?style=for-the-badge&logo=TikTok&logoColor=white" alt="TikTok" />
   </a>
   <a href="https://www.facebook.com/sankanime34">
